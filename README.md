@@ -63,8 +63,8 @@ Arduino + ML   🔜
 
 📫 Connect With Me
 
-- 💼 LinkedIn: (Add your link here)
-- 📧 Email: (Add your email)
+- 💼 LinkedIn: https://www.linkedin.com/in/gnanesh-ece?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+- 📧 Email: gnaneshchintha6@gmail.com
 
 ---
 
