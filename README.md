@@ -1,16 +1,73 @@
-## Hi there 👋
+👋 Hi, I'm Gnanesh
 
-<!--
-**Gnanesh-chintha1/Gnanesh-chintha1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 PUC 2 Student | Future ECE Engineer
+🤖 Passionate about AI, Machine Learning & Embedded Systems
+📍 India
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- 🎯 Goal: Build a career in AI-integrated Electronics (ECE + ML)
+- 💻 Currently learning: Python, Data Structures, and Machine Learning basics
+- 🔌 Exploring: Arduino, Sensors, Embedded Systems
+- 📚 Planning to master: NumPy, Pandas, Matplotlib & ML models
+- 🧠 Interested in:
+  - AI + Hardware Integration
+  - VLSI & Embedded AI
+  - Real-world problem solving
+
+---
+
+🛠️ Skills (Learning Phase)
+
+- Languages: Python (Beginner → Intermediate)
+- Core Concepts:
+  - Basic Programming
+  - Problem Solving
+- Upcoming Skills:
+  - Data Structures & Algorithms
+  - Machine Learning
+  - Embedded Systems
+
+---
+
+🔬 Projects (Coming Soon 🚧)
+
+- 🔹 Arduino-based sensor projects
+- 🔹 Python mini projects
+- 🔹 Machine Learning beginner projects
+- 🔹 AI + Electronics integration experiments
+
+---
+
+📈 My Learning Journey
+
+Python Basics  ✅
+OOP Concepts   🔄
+DSA            🔜
+Machine Learning 🔜
+Arduino + ML   🔜
+
+---
+
+🎯 2026 Goals
+
+- ✅ Strong Python foundation
+- 🔄 Build 5+ real-world projects
+- 🔄 Participate in hackathons
+- 🔄 Start contributing to open source
+- 🔄 Get internship in AI/ECE field
+
+---
+
+📫 Connect With Me
+
+- 💼 LinkedIn: (Add your link here)
+- 📧 Email: (Add your email)
+
+---
+
+⚡ Fun Fact
+
+«I’m building my future by combining Electronics + AI 🚀»
